@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SWAGOD — Store In Development</title>
+<meta name="description" content="SWAGOD South African streetwear online store is currently in development. Reach support@swagod.co.za for drop enquiries.">
+<meta name="theme-color" content="#020202">
+<meta property="og:title" content="SWAGOD — Store In Development">
+<meta property="og:description" content="Timeless streetwear, built for everyday confidence. The new online store is in development.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://swagod.co.za">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+:root{
+  --bg:#020202;
+  --surface:#0C0C0C;
+  --fg:#F5F5F5;
+  --muted:#8E8E8E;
+  --primary:#B90E0A;
+  --primary-bright:#E11D19;
+  --border:rgba(255,255,255,.12);
+  --font:system-ui,-apple-system,"Segoe UI",Roboto,Inter,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;background:var(--bg);color:var(--fg);
+  font:400 16px/1.6 var(--font);-webkit-font-smoothing:antialiased;
+  display:flex;flex-direction:column;min-height:100svh;overflow-x:clip;
+}
+.bg-photo{
+  position:fixed;inset:0;width:100%;height:100%;object-fit:cover;opacity:.34;z-index:-2;
+}
+.bg-shade{
+  position:fixed;inset:0;z-index:-1;
+  background:radial-gradient(circle at 20% 15%,rgba(185,14,10,.32),transparent 42%),
+             linear-gradient(180deg,rgba(2,2,2,.65) 0%,rgba(2,2,2,.88) 55%,#020202 100%);
+}
+.wrap{width:min(1040px,calc(100% - 32px));margin:0 auto}
+header{padding:24px 0;border-bottom:1px solid var(--border)}
+.head-in{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--fg)}
+.brand img{width:34px;height:34px;object-fit:contain}
+.brand b{font:900 19px/1 var(--font);letter-spacing:-.04em;text-transform:uppercase}
+.status{
+  display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border:1px solid var(--border);
+  background:rgba(12,12,12,.85);font:700 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;
+}
+.pulse{width:8px;height:8px;border-radius:50%;background:var(--primary-bright);box-shadow:0 0 10px var(--primary-bright)}
+
+main{flex:1;display:flex;align-items:center;padding:56px 0}
+.kicker{
+  font:700 11.5px/1.2 var(--mono);letter-spacing:.34em;text-transform:uppercase;
+  color:var(--primary-bright);border-left:2px solid var(--primary);padding-left:14px;margin:0 0 20px;
+}
+h1{
+  margin:0;font:900 clamp(3.3rem,12vw,8.4rem)/.86 var(--font);letter-spacing:-.05em;
+  text-transform:uppercase;text-shadow:0 0 32px rgba(185,14,10,.35);
+}
+.card{
+  margin-top:28px;max-width:620px;border:1px solid var(--border);border-left:3px solid var(--primary);
+  background:rgba(12,12,12,.82);backdrop-filter:blur(12px);padding:22px 24px;
+}
+.card h2{margin:0 0 8px;font:800 18px/1.25 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;
+  font:800 12px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;
+  border:1px solid var(--border);transition:background .2s,border-color .2s,color .2s;
+}
+.btn-red{background:var(--primary);border-color:var(--primary);color:#fff}
+.btn-red:hover{background:var(--primary-bright)}
+.btn-ghost{background:rgba(12,12,12,.7);color:var(--fg)}
+.btn-ghost:hover{border-color:var(--primary);color:var(--primary-bright)}
+
+.meta{
+  margin-top:34px;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  max-width:680px;
+}
+.meta div{
+  border:1px solid var(--border);background:rgba(12,12,12,.68);padding:14px 16px;
+  font:700 11px/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);
+}
+.meta strong{display:block;color:var(--fg);font-size:13px;margin-top:4px;letter-spacing:.04em}
+
+footer{padding:22px 0;border-top:1px solid var(--border);font:500 12px/1.5 var(--mono);color:var(--muted)}
+.foot-in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+footer a{color:var(--fg);text-decoration:none}
+footer a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<img class="bg-photo" src="photos/hero-bg.webp" alt="">
+<div class="bg-shade" aria-hidden="true"></div>
+
+<header>
+  <div class="wrap head-in">
+    <a class="brand" href="/">
+      <img src="photos/logo.webp" alt="SWAGOD logo">
+      <b>SWAGOD</b>
+    </a>
+    <span class="status"><span class="pulse" aria-hidden="true"></span>In Development</span>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <p class="kicker">SWAGOD // Streetwear Culture · South Africa</p>
+    <h1>SWAGOD</h1>
+    <div class="card">
+      <h2>Online Store In Development</h2>
+      <p>We are building the next release of the SWAGOD online store and restocking the upcoming drop. Online checkout will reopen shortly.</p>
+    </div>
+    <div class="actions">
+      <a class="btn btn-red" href="mailto:support@swagod.co.za?subject=SWAGOD%20Drop%20Enquiry">Email Support</a>
+      <a class="btn btn-ghost" href="https://arcadiaweb.co.za/previews/swagod/index.html">View Store Preview</a>
+    </div>
+    <div class="meta">
+      <div>Support<strong>support@swagod.co.za</strong></div>
+      <div>Shipping<strong>R150 SA · Free R2,000+</strong></div>
+      <div>Built by<strong>Arcadia Web Agency</strong></div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <span>© SWAGOD · South Africa</span>
+    <span>Website by <a href="https://arcadiaweb.co.za">Arcadia Web Agency</a></span>
+  </div>
+</footer>
+</body>
+</html>
